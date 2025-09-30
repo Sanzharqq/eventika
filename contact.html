@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+    <header id="header">
+        <div class="header-container">
+            <div class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>JIHC</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="main.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="home.html">Events</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+
+        <main class="contact-container">
+        <div class="contact-info">
+            <h1 style="color: white;">Contact us</h1>
+            <div class="info-items">
+                <div class="info-item">
+                    <img src="images/phone-call.png" alt="">
+                    <div>
+                        <h3>Phone</h3>
+                        <p>8 707 802 00 88</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <img src="images/mail.png" alt="">
+                    <div>
+                        <h3>Email</h3>
+                        <p>info@jihc.edu.kz</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <img src="images/instagram.png" alt="">
+                    <div>
+                        <h3>Instagram</h3>
+                        <p>@jihc.kz</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <img src="images/location.png" alt="">
+                    <div>
+                        <h3>Address</h3>
+                        <p>Pushkina 154a</p>
+                        <a href="https://2gis.kz/taraz/firm/70000001060683268" class="map-link">Open on map</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <h2>Leave a request</h2>
+            <form id="form" method="POST">
+                <div class="form-group">
+                    <input type="text" id="customer" name="Customer" list="customers" required>
+                    <label for="customer">Name</label>
+                    <datalist id="customers"></datalist>
+                </div>
+        
+                <div class="form-group">
+                    <input type="text" id="number" name="Number" list="numbers" required>
+                    <label for="number">Number</label>
+                    <datalist id="numbers"></datalist>
+                </div>
+        
+                <div class="form-group">
+                    <input type="text" id="clothes" name="Clothes" list="clothes" required>
+                    <label for="clothes">Your clothes</label>
+                    <datalist id="clothes"></datalist>
+                </div>
+        
+                <div class="form-group">
+                    <textarea id="message" name="Message" required></textarea>
+                    <label for="message">Message</label>
+                </div>
+        
+                <button type="submit" class="submit-btn">Submit</button>
+            </form>
+        </div>
+    </main>
+
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>JIHC College</h3>
+                <p>The leader in the field of innovative education since 1995. We are training specialists of the future.</p>
+                <div class="social-links">
+                    <a href="https://t.me/jihcounsel"><i class="fab fa-telegram"></i></a>
+                    <a href="https://www.youtube.com/@jihctv2095"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.instagram.com/jihc.kz?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Contacts</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Taraz Pushkina 154a</p>
+                <p><i class="fas fa-phone"></i> +7 (707) 802-00-88</p>
+                <p><i class="fas fa-envelope"></i> info@jihc.edu.kz</p>
+            </div>
+            <div class="footer-column">
+                <h3>Quick links</h3>
+                <a href="about.html">About JIHC</a>
+                <a href="https://jihc.edu.kz/supplydocuments">Admission</a>
+                <a href="home.html">Events</a>
+                <a href="https://jihc.edu.kz/">News</a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 JIHC. All Data Privacy.</p>
+        </div>
+    </footer>
+
+</body>
+<script src="contact.js"></script>
+</html>
